@@ -16,3 +16,7 @@ How to Install (Java Edition)
 Notes and Tips
 Recommended setup is Minecraft 26.3 with Fabric Loader and around 3 GB of memory allocated.
 Screenshots of Hyochang Park and Sam-ui-sa can be added here later to show the builds.
+-------------------------
+
+SKLauncher Official Website:
+https://skmedix,pl
