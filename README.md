@@ -33,3 +33,6 @@ SKLauncher Installation & Launching the Map (Optional)
 4. Place the extracted world folder into %appdata%\,minecraft\saves (or your launcher saves folder), select the 26,3 Fabric profile, and click Play to load the world in Singleplayer. .zip: 95MB
 -------------------------
 **There are many villagers in the map, so performance may vary on lower-end PCs.**
+-----------------------------------------
+
+"Please download it! T_T | This map file is going to become famous before long!"
