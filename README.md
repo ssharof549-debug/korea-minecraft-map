@@ -19,7 +19,7 @@ Screenshots of Hyochang Park and Sam-ui-sa can be added here later to show the b
 -------------------------
 
 SKLauncher Official Website:
-https://skmedix,pl
+https://skmedix.pl
 -------------------------
 
 SKLauncher Installation & Launching the Map (Optional)
