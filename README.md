@@ -30,6 +30,6 @@ SKLauncher Installation & Launching the Map (Optional)
 
 3. Install and select Minecraft 26,3 with Fabric Loader (if Fabric 26,3 is not listed yet, install the 26,3 Fabric Installer from fabricmc.net first).
 
-4. Place the extracted world folder into %appdata%\,minecraft\saves (or your launcher saves folder), select the 26,3 Fabric profile, and click Play to load the world in Singleplayer.
+4. Place the extracted world folder into %appdata%\,minecraft\saves (or your launcher saves folder), select the 26,3 Fabric profile, and click Play to load the world in Singleplayer. .zip: 95MB
 -------------------------
 **There are many villagers in the map, so performance may vary on lower-end PCs.**
