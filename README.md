@@ -1,4 +1,4 @@
-# Minecraft-Korea-City-Map
+# Minecraft-Korea-Map
 Minecraft Korea City Map - Hyochang Park and Sam-ui-sa Memorial Area
 
 Custom Korean historical Minecraft city map for version 26.3 with Fabric Loader, featuring Hyochang Park and the Sam-ui-sa memorial area in Seoul.
