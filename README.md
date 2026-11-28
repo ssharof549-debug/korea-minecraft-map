@@ -16,3 +16,10 @@ How to Install (Java Edition)
 Notes and Tips
 Recommended setup is Minecraft 26.3 with Fabric Loader and around 3 GB of memory allocated.
 Screenshots of Hyochang Park and Sam-ui-sa can be added here later to show the builds.
+-------------------------
+
+SKLauncher Installation & Launching the Map (Optional)
+1. Download SKLauncher from skmedix,pl for your operating system and run the installer.
+2. Open SKLauncher, sign in with your account or enter an offline profile name, and make sure Java is installed if prompted.
+3. Install and select Minecraft 26,3 with Fabric Loader (if Fabric 26,3 is not listed yet, install the 26,3 Fabric Installer from fabricmc,net first).
+4. Place the extracted world folder into %appdata%\,minecraft\saves (or your launcher's saves folder), select the 26,3 Fabric profile, and click Play to load the world in Singleplayer.
